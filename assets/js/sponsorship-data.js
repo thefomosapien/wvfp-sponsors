@@ -34,7 +34,7 @@ window.WVFP = {
      automatically — add a business only after it converts.
      level: "partner" (major/custom), "website", "jersey",
             "snack-shack", "gold", "silver", "bronze",
-            "field", "digital", "in-kind",
+            "field", "allstars", "digital", "in-kind",
             "past" (verified historical supporter — shown as text
                     under "Thank You to Past Supporters"; add
                     years: "1998–2012" if known)

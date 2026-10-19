@@ -48,8 +48,9 @@ const base=(over={})=>Object.assign({submission_id:'sub_'+(++n)+'_abcdefgh',oppo
   ok(opts.length===6 && bad.length===0,'every budget option on the website is accepted by the server ('+opts.length+')');
   const oppSel=html.slice(html.indexOf('id="f-opportunity"'),html.indexOf('</select>',html.indexOf('id="f-opportunity"')));
   const keys=[...oppSel.matchAll(/value="([^"]+)"/g)].map(m=>m[1]);
-  const badK=keys.filter(k=>!g.post(base({opportunity:k,email:'k'+k+'@ex.com'})).ok);
-  ok(keys.length===14 && badK.length===0,'every interest option on the website is accepted by the server ('+keys.length+')');
+  const g2=makeGas(ROOT); // fresh server: budget + interest checks together exceed the 20-per-10-min limit
+  const badK=keys.filter(k=>!g2.post(base({opportunity:k,email:'k'+k+'@ex.com'})).ok);
+  ok(keys.length===18 && badK.length===0,'every interest option on the website is accepted by the server ('+keys.length+')');
 }
 // 5. rate limits
 { const g=makeGas(ROOT);

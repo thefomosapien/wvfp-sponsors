@@ -16,7 +16,7 @@ filename the same.
 | Type | Purpose | Used for |
 | --- | --- | --- |
 | **Documentary photography** | Emotional connection. Real WVFP players, coaches, families, and moments. | Hero, About, Custom partnerships |
-| **Placement photography / mockups** | Shows businesses exactly where their sponsorship appears. | Field, Jersey, Snack Shack, Digital |
+| **Placement photography / mockups** | Shows businesses exactly where their sponsorship appears. | Field, Jersey, Snack Shack, Digital, All-Stars |
 
 ## The look (all documentary images)
 

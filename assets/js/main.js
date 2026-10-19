@@ -563,16 +563,16 @@
   var DIR_GROUPS = [
     { id: "website", short: "Website",   title: "Featured Website Sponsors",     levels: ["website"],                                  style: "premium",   size: "xl", logos: true,  limit: 0 },
     { id: "premier", short: "Premier",   title: "Premier Partners",              levels: ["partner", "jersey", "snack-shack", "gold"], style: "prominent", size: "lg", logos: true,  limit: 9 },
-    { id: "sponsors", short: "Sponsors",  title: "Sponsors",                      levels: ["silver", "field", "digital", "in-kind"],    style: "grid",      size: "sm", logos: true,  limit: 15 },
+    { id: "sponsors", short: "Sponsors",  title: "Sponsors",                      levels: ["silver", "field", "allstars", "digital", "in-kind"],    style: "grid",      size: "sm", logos: true,  limit: 15 },
     { id: "bronze", short: "Bronze",    title: "Bronze Supporters",             levels: ["bronze"],                                   style: "names",     logos: false },
     { id: "past", short: "Past",      title: "Thank You to Past Supporters",  levels: ["past"],                                     style: "names",     logos: false }
   ];
   // Within a tier, higher commitments come first, then alphabetical
-  var LEVEL_RANK = ["website", "partner", "jersey", "snack-shack", "gold", "silver", "field", "digital", "in-kind", "bronze", "past"];
+  var LEVEL_RANK = ["website", "partner", "jersey", "snack-shack", "gold", "silver", "field", "allstars", "digital", "in-kind", "bronze", "past"];
   var LEVEL_NAMES = {
     "website": "Website Partner", "partner": "Major Partner", "jersey": "Jersey Sponsor",
     "snack-shack": "Snack Shack Presenting Sponsor", "gold": "Gold", "silver": "Silver", "bronze": "Bronze",
-    "field": "Field Sponsor", "digital": "Digital Sponsor", "in-kind": "In-Kind Partner", "past": "Past Supporter"
+    "field": "Field Sponsor", "allstars": "All-Stars Sponsor", "digital": "Digital Sponsor", "in-kind": "In-Kind Partner", "past": "Past Supporter"
   };
 
   var dirList = $("#dirList");

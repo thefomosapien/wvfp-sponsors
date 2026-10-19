@@ -26,7 +26,7 @@ official logo files.
 
 1. **Hero:** "Support girls softball. Strengthen the game.", two calls to action (Explore Sponsorships · Become a Partner), and one line: "Opportunities starting at $250"
 2. **About WVFP:** the league's story, quick facts, and what sponsorship supports
-3. **Featured sponsorships** ("Promote your business while supporting girls softball"): four category cards (Field, Jersey, Snack Shack, Digital), each with the same structure: starting price, duration label, exactly three short benefits, and "View details." Variants, comparisons, exclusivity, and full terms open in a modal.
+3. **Featured sponsorships** ("Promote your business while supporting girls softball"): five category cards (Field, Jersey, Snack Shack, Digital, and a full-width summer All-Stars card), each with the same structure: starting price, duration label, exactly three short benefits, and "View details." Variants, comparisons, exclusivity, and full terms open in a modal.
 4. **Community supporters** ("Make a difference with a contribution at any level"): Bronze ("Show your support"), Silver ("Get recognized"), and Gold ("Become a featured supporter") with progressively more visual weight, a pointer back to featured sponsorships for businesses that want advertising, and a "Compare levels & terms" table (expandable per-level comparisons on phones)
 5. **Custom partnerships:** $5,000+, the planned scholarship program, equipment, facilities, and in-kind support
 6. **Our community partners:** a filterable directory generated from the data file, in four tiers (see below)

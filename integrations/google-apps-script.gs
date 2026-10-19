@@ -79,6 +79,10 @@ var OPPORTUNITIES = {
   "dedicated-banner": "Dedicated Field Banner — $750",
   "jersey":           "Jersey Sponsorship — from $2,500",
   "snack-shack":      "Snack Shack Sponsorship — $1,500/season",
+  "allstars":         "All-Stars Sponsorship (summer) — from $500",
+  "allstars-shared-banner":    "Shared All-Stars Banner — $500/summer",
+  "allstars-dedicated-banner": "Dedicated All-Stars Banner — $1,500/summer",
+  "allstars-uniform": "All-Stars Uniform Sponsorship — contact us",
   "digital":          "Digital Sponsorship — from $300",
   "website":          "Official Website Sponsor — $1,500/yr",
   "digital-feature":  "Digital Feature — $300",
@@ -108,6 +112,10 @@ var INVENTORY_SEED = [
   ["jersey-spring",    "Spring Jersey Sponsorship",       4500,  1],
   ["jersey-fall",      "Fall Jersey Sponsorship",         2500,  1],
   ["snack-shack",      "Snack Shack Presenting Sponsor (per season)", 1500, 2],
+  // One All-Stars banner per summer: either dedicated (1) or shared (up to 20)
+  ["allstars-shared-banner",    "Shared All-Stars Banner (summer)",    500,  20],
+  ["allstars-dedicated-banner", "Dedicated All-Stars Banner (summer)", 1500, 1],
+  ["allstars-uniform", "All-Stars Uniform Sponsorship (summer)", "",  ""],
   ["website",          "Official Website Sponsor",        1500,  4],
   ["digital-feature",  "Digital Feature (per season)",    300,   6],
   ["bronze",           "Bronze Community Supporter",      250,   ""],
@@ -118,6 +126,7 @@ var INVENTORY_HEADERS = ["Product key", "Product", "Price", "Season", "Capacity"
 var INTEREST_GROUPS = {
   "field": ["shared-banner", "dedicated-banner"],
   "jersey": ["jersey-spring", "jersey-fall"],
+  "allstars": ["allstars-shared-banner", "allstars-dedicated-banner", "allstars-uniform"],
   "digital": ["website", "digital-feature"]
 };
 

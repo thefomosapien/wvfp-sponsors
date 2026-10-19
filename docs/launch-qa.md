@@ -13,7 +13,7 @@ inbox, and real devices.
 - [ ] After you scroll past the hero, the gold **Become a Sponsor** button appears at the bottom. It hides when the form is on screen.
 
 ## 2. Every option
-For each card (Field, Jersey, Snack Shack, Digital):
+For each card (Field, Jersey, Snack Shack, Digital, All-Stars):
 - [ ] The card shows a price, a duration label, and three benefits.
 - [ ] **View details** opens the options, exclusivity, and terms. No counts, open slots, or sold-out labels appear anywhere.
 - [ ] **Full terms** expands.
