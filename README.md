@@ -205,14 +205,15 @@ select Jersey with that season already chosen.)
 ## Photography
 
 Each image placement has a specific art direction and a fixed file in
-`assets/img/photos/` (`hero.jpg`, `about.jpg`, `field.jpg`, `jersey.jpg`, `custom.jpg`).
-The Snack Shack and Digital cards use built-in placement mockups for now. See
+`assets/img/photos/` (`hero`, `about`, `field`, `jersey`, `snack-shack`, `digital`, `custom`;
+each as `.jpg` plus a lighter `.webp`). The All-Stars card still uses a built-in drawing. See
 **[docs/photography-art-direction.md](docs/photography-art-direction.md)** for the full
 brief, ratios, and permissions checklist. Add `?slots` to the URL to see every placement
 labeled on the page.
 
-The current photos are stand-ins from the brand guide mockups. Replace them with real,
-released WVFP photography before launch.
+The hero, about, jersey, and custom images are real WVFP photographs; field, Snack Shack, and
+digital are placement mockups. Confirm a signed release exists for every identifiable minor before
+launch (see the permissions checklist in the photography doc).
 
 ## Before launch
 

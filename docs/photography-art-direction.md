@@ -63,7 +63,7 @@ filename the same.
 
 ### 5. Snack Shack: the gathering place
 **File:** `snack-shack.jpg` · **Ratio:** 4:3 · **Size:** 1600 × 1200 px
-*(Currently an illustrated placeholder in the HTML. To swap in a photo, replace the `.shack` mockup markup in the Snack Shack card with an `<img class="photo" src="assets/img/photos/snack-shack.jpg">`.)*
+*(Now a mockup image: the real Snack Shack window with "Presented by Your Business" signs on both shutters.)*
 
 - **Show:** WVFP's actual Snack Shack on a busy game day, with service windows, parents, and players.
 - **Final asset:** add the "Snack Shack presented by [Business]" signs as a realistic mockup on the doors or other approved locations.
@@ -71,9 +71,11 @@ filename the same.
 - **Avoid:** generic food photography. Use an empty building only as the base for the placement mockup.
 
 ### 6. Digital sponsorship: our real website
-**No photograph.** The card uses a branded browser-and-phone mockup built in HTML/CSS. It shows a sponsor logo in its intended placement, annotated "Sitewide sponsor placement" and "Clickable business logo."
+**File:** `digital.jpg` · **Ratio:** 4:3 · **Size:** 1600 × 1200 px
 
-- **Upgrade later:** replace the mockup with a screenshot-based mockup of the real wvfastpitch.org once the sitewide sponsor strip exists. Keep both annotations.
+**No photograph.** The card shows a branded mockup of the website and an Instagram post, each marked "Your Business" in its sponsor placement.
+
+- **Upgrade later:** replace it with a screenshot-based mockup of the real wvfastpitch.org once the sitewide sponsor strip exists.
 
 ### 7. Custom partnerships: what investment makes possible
 **File:** `custom.jpg` · **Ratio:** 16:9 · **Size:** 2400 × 1350 px
@@ -95,14 +97,14 @@ filename the same.
 | Field sponsorship | `field.jpg` | Placement: real field + banner mockup | 4:3 |
 | Jersey sponsorship | `jersey.jpg` | Placement: uniform + sponsor location | 4:3 |
 | Snack Shack | `snack-shack.jpg` | Placement: real building + sign mockup | 4:3 |
-| Digital sponsorship | — (HTML mockup) | Placement: website + phone | 4:3 |
+| Digital sponsorship | `digital.jpg` | Placement: website + phone mockup | 4:3 |
 | Custom partnerships | `custom.jpg` | Documentary: coach/team moment | 16:9 |
 
 ## Current placeholders
 
-The images in `assets/img/photos/` now are **stand-ins** carried over from the brand guide's mockups.
-They show the intended composition and ratio for each slot but are not real WVFP photos.
-Replace them before launch.
+The hero, about, jersey, and custom images are real WVFP photographs, cropped to each ratio and given a
+shared light color grade. Field, Snack Shack, and digital are placement mockups. Each image ships as a
+`.jpg` plus a lighter `.webp`; regenerate both when replacing one.
 
 ## Permissions (required)
 
