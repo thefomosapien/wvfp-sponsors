@@ -159,7 +159,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   padding: calc(var(--header-h) + clamp(3rem, 8vw, 6rem)) 0 clamp(2.2rem, 4vw, 3rem);
 }
 .hero__bg { position: absolute; inset: 0; z-index: -1; }
-.hero__bg img { width: 100%; height: 100%; object-fit: cover; object-position: 82% 60%; filter: saturate(.95) sepia(.08); } /* pitcher sits right of center; keep her in view on phones */
+.hero__bg img { width: 100%; height: 100%; object-fit: cover; object-position: 80% 60%; filter: saturate(.95) sepia(.08); } /* pitcher sits right of center; keep her in view on phones */
 /* Dark, uncluttered left side for copy; subjects stay visible center-right */
 .hero__bg::after {
   content: ""; position: absolute; inset: 0;
