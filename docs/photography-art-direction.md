@@ -98,13 +98,15 @@ filename the same.
 | Jersey sponsorship | `jersey.jpg` | Placement: uniform + sponsor location | 4:3 |
 | Snack Shack | `snack-shack.jpg` | Placement: real building + sign mockup | 4:3 |
 | Digital sponsorship | `digital.jpg` | Placement: website + phone mockup | 4:3 |
+| All-Stars sponsorship | `all-stars.jpg` | Documentary: team with sponsor banner | 5:4 |
 | Custom partnerships | `custom.jpg` | Documentary: coach/team moment | 16:9 |
 
 ## Current placeholders
 
-The hero, about, jersey, and custom images are real WVFP photographs, cropped to each ratio and given a
-shared light color grade. Field, Snack Shack, and digital are placement mockups. Each image ships as a
-`.jpg` plus a lighter `.webp`; regenerate both when replacing one.
+The hero, about, custom, and All-Stars images are real WVFP photographs, cropped to each ratio and given a
+shared light color grade. Field, Snack Shack, and digital are placement mockups. The jersey image is
+still a **stand-in** from the brand guide and needs a real photo. Each image ships as a `.jpg` plus a
+lighter `.webp`; regenerate both when replacing one.
 
 ## Permissions (required)
 

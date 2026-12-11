@@ -297,26 +297,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .cat__inquire:hover { color: var(--red); text-decoration: underline; text-underline-offset: 4px; }
 
 /* Placement mockups (not photographs) */
-.cat__media--mock { display: grid; place-items: center; padding: 1.6rem; }
 .mock-tag { position: absolute; left: .9rem; bottom: .9rem; font-size: .62rem; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; color: var(--brown); background: rgba(255,247,232,.85); padding: .25rem .6rem; border-radius: 999px; }
 
-/* All-Stars: wide card + travel banner mockup */
+/* All-Stars: full-width card */
 .cat--wide { grid-column: 1 / -1; flex-direction: row; }
 .cat--wide .cat__media { flex: 0 0 48%; aspect-ratio: auto; min-height: 100%; }
-.cat__media--allstars { background: radial-gradient(circle at 70% 15%, #f6e7c4 0%, transparent 55%), linear-gradient(180deg, #a9c6d0 0%, #d9e5e2 55%, #b99a66 55.2%, #a9895a 100%); }
-.road { width: min(100%, 360px); display: grid; gap: .8rem; justify-items: center; }
-.road__pennant { margin: 0; font-family: var(--f-display); font-weight: 900; font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; color: var(--cream); background: var(--red); padding: .35rem 1.4rem .35rem .9rem; clip-path: polygon(0 0, 100% 0, 88% 50%, 100% 100%, 0 100%); }
-.road .banner { width: 100%; }
-.road__stops { list-style: none; margin: 0; padding: 0; display: flex; gap: .4rem; flex-wrap: wrap; justify-content: center; }
-.road__stops li { font-size: .6rem; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: var(--brown); background: rgba(255,247,232,.9); padding: .25rem .55rem; border-radius: 999px; }
-.road__stops li::before { content: "📍"; margin-right: .25rem; }
+.cat--wide .cat__media > picture > img { position: absolute; inset: 0; }
 
-.note-pin { position: absolute; font-size: .64rem; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: var(--cream); background: var(--brown); padding: .3rem .6rem; border-radius: 999px; box-shadow: var(--shadow-sm); white-space: nowrap; }
-.note-pin::before { content: ""; position: absolute; width: 2px; height: 16px; background: var(--brown); left: 22px; }
-.note-pin--a { top: 9%; right: 6%; }
-.note-pin--a::before { top: 100%; }
-.note-pin--b { bottom: 7%; left: 8%; }
-.note-pin--b::before { bottom: 100%; }
 
 /* ============================================================
    OPTION DIALOGS
@@ -443,7 +430,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
    CUSTOM PARTNERSHIPS
    ============================================================ */
 .custom__media { margin: 0 0 clamp(2rem, 5vw, 3.2rem); border-radius: calc(var(--radius) + 4px); overflow: hidden; aspect-ratio: 16 / 9; max-height: 460px; width: 100%; box-shadow: 0 30px 60px rgba(0,0,0,.35); }
-.custom__media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; } /* keeps the coaches' faces in the wide desktop strip */
+.custom__media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; } /* keeps faces and gloves in the wide desktop strip */
 .custom { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
 .custom > * { min-width: 0; }
 .custom__head .section-intro { margin-bottom: 1.8rem; }
@@ -707,8 +694,6 @@ a.dir-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
   .choices, .dlg__cols, .banner-demo { grid-template-columns: minmax(0, 1fr); }
   .cat--wide { flex-direction: column; }
   .cat--wide .cat__media { flex: none; aspect-ratio: 4 / 3; min-height: 0; }
-  .cat__media--allstars .note-pin, .road__stops { display: none; }
-  .road { width: min(100%, 280px); }
 }
 
 @media (max-width: 720px) {
@@ -734,9 +719,6 @@ a.dir-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
   .facts strong { font-size: 1.4rem; }
   .facts li:nth-child(3) strong { font-size: 1.02rem; }
   .cat__actions { flex-direction: column; align-items: stretch; gap: .8rem; text-align: center; }
-  .note-pin { font-size: .56rem; }
-  .note-pin--b { bottom: 3%; }
-  .note-pin::before { display: none; }
   .seg { grid-template-columns: 1fr 1fr 1fr; }
 }
 
