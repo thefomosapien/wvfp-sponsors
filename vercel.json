@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/play",
+      "destination": "/api/qr-route?placement=play"
+    },
+    {
+      "source": "/:season(s[0-9]{2})/:placement([a-z0-9-]+)",
+      "destination": "/api/qr-route?season=:season&placement=:placement"
+    }
+  ]
+}
