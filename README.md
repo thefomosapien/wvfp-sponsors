@@ -216,6 +216,14 @@ digital are placement mockups; the jersey image is still a stand-in from the bra
 signed release exists for every identifiable minor before launch (see the permissions checklist in
 the photography doc).
 
+## Printable one-sheet
+
+`assets/downloads/wvfp-sponsorship-one-sheet.pdf` is the one-page program summary (currently
+Spring 2027). It is linked from the Featured Sponsorships intro, the inquiry section, and the footers.
+To update it, replace that file and keep the same filename so every link keeps working; update
+the sheet whenever prices or options change (it repeats the site's prices). Its QR code points to
+`https://sponsors.wvfastpitch.org/`.
+
 ## Before launch
 
 - [ ] Board approves pricing, benefits, and terms, then set `pricingStatus: "approved"`

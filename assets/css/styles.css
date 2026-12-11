@@ -778,3 +778,13 @@ a.dir-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
 @media (max-width: 760px) { .badge-options { grid-template-columns: 1fr; } }
 .partners-badge-link { font-weight: 700; color: var(--ink-soft); margin: 0; }
 .partners-badge-link a { color: var(--red); }
+
+/* Printable one-sheet link (Featured Sponsorships intro, inquiry section) */
+.onesheet-link { display: inline-flex; align-items: center; gap: .5rem; margin-top: .9rem; padding-bottom: .15rem; font-weight: 900; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--deep-red); text-decoration: none; border-bottom: 2px solid var(--gold); }
+.onesheet-link:hover, .onesheet-link:focus-visible { color: var(--red); border-bottom-color: var(--red); }
+.onesheet-link svg { flex: none; }
+.onesheet-link small { font-size: .62rem; font-weight: 900; letter-spacing: .1em; color: var(--deep-red); background: var(--gold); padding: .12rem .4rem; border-radius: 4px; }
+.section-head__aside > .onesheet-link { margin-top: 1.1rem; }
+.inquire__sheet { margin: 1.2rem 0 1.6rem; color: rgba(255,247,232,.9); font-weight: 700; }
+.inquire__sheet .onesheet-link { margin: 0 0 0 .4rem; color: var(--cream); }
+.inquire__sheet .onesheet-link:hover, .inquire__sheet .onesheet-link:focus-visible { color: var(--gold); border-bottom-color: var(--gold); }
